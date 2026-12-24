@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shapes of Molecules &amp; Ions - A-Level Chemistry</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- MathJax Configuration (strict bracket notation, zero dollar signs) -->
+    <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']]
+      }
+    };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            letter-spacing: -0.011em;
+        }
+        .font-mono-custom {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .derivation-block {
+            background: #f0fdf4;
+            padding: 1.25rem;
+            border-radius: 0.75rem;
+            border: 1px solid #bbf7d0;
+            line-height: 1.8;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(187, 247, 208, 0.75);
+            box-shadow: 0 4px 20px -2px rgba(6, 78, 59, 0.05), 0 2px 6px -1px rgba(6, 78, 59, 0.03);
+        }
+        .glass-card-accent {
+            background: rgba(255, 255, 255, 0.98);
+            border: 1px solid rgba(134, 239, 172, 0.85);
+            box-shadow: 0 10px 25px -3px rgba(6, 78, 59, 0.06);
+        }
+        .nav-tab.active {
+            background-color: #047857;
+            color: #ffffff;
+            border-color: #059669;
+            box-shadow: 0 2px 6px rgba(4, 120, 87, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-emerald-50/70 text-slate-800 antialiased selection:bg-emerald-200 selection:text-emerald-900">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-b from-emerald-950 via-emerald-900 to-teal-950 text-white py-12 px-6 shadow-xl border-b border-emerald-500/20">
+        <div class="max-w-5xl mx-auto space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs font-mono-custom font-semibold tracking-wider text-emerald-300 uppercase bg-emerald-900/60 px-3.5 py-1.5 rounded-full border border-emerald-500/30">
+                    A-Level Chemistry &bull; OCR &bull; AQA &bull; Edexcel &bull; IB DP
+                </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-100 via-teal-200 to-emerald-400">
+                Shapes of Molecules &amp; Ions
+            </h1>
+            <div class="flex flex-wrap gap-2 pt-1">
+                <span class="bg-emerald-900/50 text-emerald-200 text-xs px-3 py-1 rounded-full border border-emerald-700/60 font-medium">Repulsion Theory (VSEPR)</span>
+                <span class="bg-emerald-900/50 text-emerald-200 text-xs px-3 py-1 rounded-full border border-emerald-700/60 font-medium">Lone Pair</span>
+                <span class="bg-emerald-900/50 text-emerald-200 text-xs px-3 py-1 rounded-full border border-emerald-700/60 font-medium">Bond Angle</span>
+                <span class="bg-emerald-900/50 text-emerald-200 text-xs px-3 py-1 rounded-full border border-emerald-700/60 font-medium">Multiple Bonds</span>
+                <span class="bg-emerald-900/50 text-emerald-200 text-xs px-3 py-1 rounded-full border border-emerald-700/60 font-medium">Isoelectronic</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto py-10 px-6 space-y-12">
+
+        <!-- Learning Objectives Card -->
+        <section class="glass-card-accent p-6 rounded-2xl">
+            <h2 class="text-base font-bold text-emerald-900 flex items-center gap-2 mb-3">
+                <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                Core Specification Learning Objectives
+            </h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-700 leading-relaxed">
+                <li class="bg-white/80 p-3.5 rounded-xl border border-emerald-200/80 shadow-xs">
+                    <span class="text-emerald-700 font-bold block mb-1 uppercase tracking-wide text-[11px]">1. Electron-Pair Repulsion Theory</span>
+                    Describe the electron-pair repulsion (VSEPR) theory, including the two basic rules and the relative repulsion strengths between bonding pairs and lone pairs.
+                </li>
+                <li class="bg-white/80 p-3.5 rounded-xl border border-emerald-200/80 shadow-xs">
+                    <span class="text-emerald-700 font-bold block mb-1 uppercase tracking-wide text-[11px]">2. Shapes of Molecules &amp; Ions</span>
+                    Predict the 3D shapes and bond angles of covalent molecules (including multiple bonds and expanded octets) and polyatomic ions, including isoelectronic species.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 1: Electron-Pair Repulsion Theory (VSEPR) -->
+        <section class="space-y-5">
+            <div class="border-b border-emerald-300 pb-2">
+                <h2 class="text-xl md:text-2xl font-bold text-emerald-950 flex items-center gap-2.5">
+                    <span class="flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-600 text-white text-xs font-bold font-mono-custom">01</span>
+                    Electron-Pair Repulsion Theory (VSEPR)
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 text-xs">
+                <div class="md:col-span-6 glass-card p-5 rounded-2xl space-y-3 border-t-4 border-emerald-500">
+                    <h3 class="font-bold text-sm text-emerald-950">Principles of VSEPR Theory</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        <strong>VSEPR</strong> stands for <strong>Valence Shell Electron Pair Repulsion</strong>. It explains that:
+                    </p>
+                    <ul class="list-disc pl-4 text-slate-700 space-y-1 leading-relaxed">
+                        <li>The electron pairs surrounding a central atom determine the shape of the molecule or ion.</li>
+                        <li>The electron pairs repel one another so that they are arranged as <strong>far apart as possible</strong>.</li>
+                        <li>This arrangement minimises repulsion and holds the bonded atoms in a definite shape.</li>
+                        <li>Different numbers of electron pairs result in different shapes.</li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-6 glass-card p-5 rounded-2xl space-y-3 border-t-4 border-teal-500">
+                    <h3 class="font-bold text-sm text-teal-950">The Two Basic Rules of VSEPR</h3>
+                    <div class="space-y-2.5">
+                        <div class="p-3 bg-emerald-50/80 rounded-xl border border-emerald-200">
+                            <span class="font-bold text-emerald-900 block">Rule 1: Maximum Separation</span>
+                            <p class="text-slate-700 mt-0.5 leading-relaxed">
+                                All \(\sigma\)-bonded electron pairs and all lone pairs arrange themselves as far apart in space as is possible. \(\pi\)-bonded electron pairs are excluded (each multiple bond counts as one bonding region).
+                            </p>
+                        </div>
+                        <div class="p-3 bg-amber-50/80 rounded-xl border border-amber-200">
+                            <span class="font-bold text-amber-900 block">Rule 2: Lone-Pair Dominance</span>
+                            <p class="text-slate-700 mt-0.5 leading-relaxed">
+                                <strong>Lone pairs repel more strongly than bonding pairs.</strong> A lone pair is slightly closer to the central atom and occupies more space (is more diffuse), pushing bonding pairs closer together.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vector SVG: Relative Repulsion Between Electron Pairs -->
+            <div class="glass-card-accent p-5 rounded-2xl space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-200 pb-2">
+                    <h3 class="font-bold text-sm text-emerald-950">Relative Repulsion Between Electron Pairs</h3>
+                    <span class="text-[11px] font-mono-custom text-emerald-700 font-semibold">BP–BP &lt; BP–LP &lt; LP–LP</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-center">
+                    <!-- BP-BP -->
+                    <div class="bg-slate-950 p-4 rounded-xl border border-sky-800/60 space-y-2">
+                        <span class="inline-block bg-sky-500/20 text-sky-300 border border-sky-500/40 px-2.5 py-0.5 rounded-full font-bold font-mono-custom">Bonding-Pair / Bonding-Pair</span>
+                        <svg width="200" height="105" viewBox="0 0 200 105" class="mx-auto">
+                            <text x="100" y="50" fill="#e2e8f0" font-size="18" font-weight="bold" text-anchor="middle">C</text>
+                            <text x="42" y="88" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">H</text>
+                            <text x="158" y="88" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">H</text>
+                            <line x1="88" y1="53" x2="52" y2="78" stroke="#cbd5e1" stroke-width="2.5" />
+                            <line x1="112" y1="53" x2="148" y2="78" stroke="#cbd5e1" stroke-width="2.5" />
+                            <!-- Shared clouds -->
+                            <ellipse cx="72" cy="64" rx="18" ry="6" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1" transform="rotate(-34 72 64)" />
+                            <ellipse cx="128" cy="64" rx="18" ry="6" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1" transform="rotate(34 128 64)" />
+                            <circle cx="69" cy="66" r="2.2" fill="#7dd3fc" /><circle cx="76" cy="61" r="2.2" fill="#7dd3fc" />
+                            <circle cx="124" cy="61" r="2.2" fill="#7dd3fc" /><circle cx="131" cy="66" r="2.2" fill="#7dd3fc" />
+                            <!-- Repulsion arrow -->
+                            <path d="M 74 34 Q 100 18 126 34" fill="none" stroke="#a855f7" stroke-width="2" />
+                            <polygon points="74,34 80,29 82,36" fill="#a855f7" />
+                            <polygon points="126,34 118,36 120,29" fill="#a855f7" />
+                        </svg>
+                        <p class="text-slate-300 font-mono-custom text-[11px]">Weakest repulsion</p>
+                    </div>
+
+                    <!-- BP-LP -->
+                    <div class="bg-slate-950 p-4 rounded-xl border border-purple-800/60 space-y-2">
+                        <span class="inline-block bg-purple-500/20 text-purple-300 border border-purple-500/40 px-2.5 py-0.5 rounded-full font-bold font-mono-custom">Bonding-Pair / Lone-Pair</span>
+                        <svg width="200" height="105" viewBox="0 0 200 105" class="mx-auto">
+                            <text x="95" y="55" fill="#e2e8f0" font-size="18" font-weight="bold" text-anchor="middle">C</text>
+                            <text x="40" y="90" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">H</text>
+                            <line x1="82" y1="58" x2="50" y2="80" stroke="#cbd5e1" stroke-width="2.5" />
+                            <ellipse cx="67" cy="68" rx="18" ry="6" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1" transform="rotate(-32 67 68)" />
+                            <circle cx="64" cy="70" r="2.2" fill="#7dd3fc" /><circle cx="71" cy="65" r="2.2" fill="#7dd3fc" />
+                            <!-- Lone pair lobe -->
+                            <path d="M 105 46 C 128 18, 162 28, 152 54 C 145 72, 118 60, 105 46 Z" fill="#facc15" fill-opacity="0.35" stroke="#fde047" stroke-width="1.5" />
+                            <circle cx="132" cy="40" r="2.8" fill="#fde047" /><circle cx="141" cy="46" r="2.8" fill="#fde047" />
+                            <!-- Repulsion arrow -->
+                            <path d="M 62 46 Q 88 22 114 34" fill="none" stroke="#c084fc" stroke-width="2.2" />
+                            <polygon points="62,46 65,39 70,44" fill="#c084fc" />
+                            <polygon points="114,34 106,34 109,28" fill="#c084fc" />
+                        </svg>
+                        <p class="text-purple-200 font-mono-custom text-[11px]">Intermediate repulsion</p>
+                    </div>
+
+                    <!-- LP-LP -->
+                    <div class="bg-slate-950 p-4 rounded-xl border border-emerald-800/60 space-y-2">
+                        <span class="inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-2.5 py-0.5 rounded-full font-bold font-mono-custom">Lone-Pair / Lone-Pair</span>
+                        <svg width="200" height="105" viewBox="0 0 200 105" class="mx-auto">
+                            <text x="100" y="72" fill="#e2e8f0" font-size="18" font-weight="bold" text-anchor="middle">C</text>
+                            <!-- Left lone pair lobe -->
+                            <path d="M 90 60 C 60 32, 36 42, 48 68 C 56 84, 78 74, 90 60 Z" fill="#facc15" fill-opacity="0.35" stroke="#fde047" stroke-width="1.5" />
+                            <circle cx="62" cy="52" r="2.8" fill="#fde047" /><circle cx="56" cy="60" r="2.8" fill="#fde047" />
+                            <!-- Right lone pair lobe -->
+                            <path d="M 110 60 C 140 32, 164 42, 152 68 C 144 84, 122 74, 110 60 Z" fill="#facc15" fill-opacity="0.35" stroke="#fde047" stroke-width="1.5" />
+                            <circle cx="138" cy="52" r="2.8" fill="#fde047" /><circle cx="144" cy="60" r="2.8" fill="#fde047" />
+                            <!-- Repulsion arrow -->
+                            <path d="M 76 34 Q 100 16 124 34" fill="none" stroke="#4ade80" stroke-width="2.5" />
+                            <polygon points="76,34 83,30 83,37" fill="#4ade80" />
+                            <polygon points="124,34 117,37 117,30" fill="#4ade80" />
+                        </svg>
+                        <p class="text-emerald-300 font-mono-custom text-[11px]">Strongest repulsion</p>
+                    </div>
+                </div>
+                <div class="derivation-block text-center text-xs font-mono-custom font-bold text-emerald-950 py-2.5">
+                    Order of increasing repulsion: &nbsp; BP–BP &nbsp;&lt;&nbsp; BP–LP &nbsp;&lt;&nbsp; LP–LP
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive VSEPR Molecular Shape Explorer -->
+        <section class="space-y-5">
+            <div class="border-b border-emerald-300 pb-2">
+                <h2 class="text-xl md:text-2xl font-bold text-emerald-950 flex items-center gap-2.5">
+                    <span class="flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-600 text-white text-xs font-bold font-mono-custom">02</span>
+                    Interactive VSEPR Shape Explorer
+                </h2>
+            </div>
+
+            <div class="glass-card-accent p-5 sm:p-6 rounded-2xl space-y-4">
+                <div class="flex flex-wrap gap-1.5 text-xs font-mono-custom" id="vsepr-tabs">
+                    <button type="button" onclick="selectVsepr('CH4')" id="vtab-CH4" class="nav-tab active px-3 py-1.5 rounded-lg border border-emerald-300 transition">CH₄</button>
+                    <button type="button" onclick="selectVsepr('NH3')" id="vtab-NH3" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">NH₃</button>
+                    <button type="button" onclick="selectVsepr('H2O')" id="vtab-H2O" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">H₂O</button>
+                    <button type="button" onclick="selectVsepr('CO2')" id="vtab-CO2" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">CO₂</button>
+                    <button type="button" onclick="selectVsepr('BF3')" id="vtab-BF3" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">BF₃</button>
+                    <button type="button" onclick="selectVsepr('PCl5')" id="vtab-PCl5" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">PCl₅</button>
+                    <button type="button" onclick="selectVsepr('SF6')" id="vtab-SF6" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">SF₆</button>
+                    <button type="button" onclick="selectVsepr('NH4+')" id="vtab-NH4+" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">NH₄⁺</button>
+                    <button type="button" onclick="selectVsepr('CO32-')" id="vtab-CO32-" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">CO₃²⁻</button>
+                    <button type="button" onclick="selectVsepr('NO3-')" id="vtab-NO3-" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">NO₃⁻</button>
+                    <button type="button" onclick="selectVsepr('SO42-')" id="vtab-SO42-" class="nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition">SO₄²⁻</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+                    <div class="md:col-span-6 bg-slate-950 rounded-xl p-4 border border-emerald-800/60 flex items-center justify-center min-h-[210px]" id="vsepr-svg-stage"></div>
+                    <div class="md:col-span-6 space-y-3 text-xs">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span id="vsepr-shape-badge" class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full font-bold text-sm">Tetrahedral</span>
+                            <span id="vsepr-angle-badge" class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full font-mono-custom font-bold">109.5°</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2.5 font-mono-custom">
+                            <div class="p-2.5 bg-emerald-50/80 rounded-lg border border-emerald-200">
+                                <span class="text-slate-500 block text-[10px] uppercase">Bonding Regions</span>
+                                <strong id="vsepr-bp" class="text-emerald-950 text-sm">4</strong>
+                            </div>
+                            <div class="p-2.5 bg-purple-50/80 rounded-lg border border-purple-200">
+                                <span class="text-slate-500 block text-[10px] uppercase">Lone Pairs</span>
+                                <strong id="vsepr-lp" class="text-purple-950 text-sm">0</strong>
+                            </div>
+                        </div>
+                        <p id="vsepr-desc" class="text-slate-700 leading-relaxed bg-white/80 p-3 rounded-xl border border-emerald-200/80"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Molecular Shapes from 4 Electron Pairs & Multiple Bonds -->
+        <section class="space-y-5">
+            <div class="border-b border-emerald-300 pb-2">
+                <h2 class="text-xl md:text-2xl font-bold text-emerald-950 flex items-center gap-2.5">
+                    <span class="flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-600 text-white text-xs font-bold font-mono-custom">03</span>
+                    Molecules, Multiple Bonds &amp; Ions
+                </h2>
+            </div>
+
+            <p class="text-xs text-slate-700 leading-relaxed">
+                <strong>X-ray diffraction</strong> provides accurate experimental evidence about bond lengths and bond angles. A <strong>bond angle</strong> is the angle between two covalent bonds in a molecule or giant covalent structure. Each lone pair around a central atom reduces the bond angle by approximately <strong>\(2.5^\circ\)</strong>.
+            </p>
+
+            <div class="glass-card p-5 rounded-2xl overflow-x-auto">
+                <table class="w-full text-xs text-left border-collapse min-w-[600px]">
+                    <thead>
+                        <tr class="bg-emerald-900 text-white font-mono-custom">
+                            <th class="p-2.5 border border-emerald-700">Species</th>
+                            <th class="p-2.5 border border-emerald-700 text-center">Bonding Regions</th>
+                            <th class="p-2.5 border border-emerald-700 text-center">Lone Pairs</th>
+                            <th class="p-2.5 border border-emerald-700 text-center">Bond Angle(s)</th>
+                            <th class="p-2.5 border border-emerald-700">Shape Name</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-emerald-100 bg-white">
+                        <tr><td class="p-2 border border-emerald-200 font-bold font-mono-custom">CO₂</td><td class="p-2 border border-emerald-200 text-center">2 (double)</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">180°</td><td class="p-2 border border-emerald-200 font-semibold">Linear</td></tr>
+                        <tr class="bg-emerald-50/40"><td class="p-2 border border-emerald-200 font-bold font-mono-custom">BF₃</td><td class="p-2 border border-emerald-200 text-center">3</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">120°</td><td class="p-2 border border-emerald-200 font-semibold">Trigonal planar</td></tr>
+                        <tr><td class="p-2 border border-emerald-200 font-bold font-mono-custom">CH₄</td><td class="p-2 border border-emerald-200 text-center">4</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">109.5°</td><td class="p-2 border border-emerald-200 font-semibold">Tetrahedral</td></tr>
+                        <tr class="bg-emerald-50/40"><td class="p-2 border border-emerald-200 font-bold font-mono-custom">NH₃</td><td class="p-2 border border-emerald-200 text-center">3</td><td class="p-2 border border-emerald-200 text-center">1</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">107°</td><td class="p-2 border border-emerald-200 font-semibold">Trigonal pyramidal</td></tr>
+                        <tr><td class="p-2 border border-emerald-200 font-bold font-mono-custom">H₂O</td><td class="p-2 border border-emerald-200 text-center">2</td><td class="p-2 border border-emerald-200 text-center">2</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">104.5°</td><td class="p-2 border border-emerald-200 font-semibold">Non-linear (bent)</td></tr>
+                        <tr class="bg-emerald-50/40"><td class="p-2 border border-emerald-200 font-bold font-mono-custom">PCl₅</td><td class="p-2 border border-emerald-200 text-center">5</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">90°, 120°, 180°</td><td class="p-2 border border-emerald-200 font-semibold">Trigonal bipyramidal</td></tr>
+                        <tr><td class="p-2 border border-emerald-200 font-bold font-mono-custom">SF₆</td><td class="p-2 border border-emerald-200 text-center">6</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">90°, 180°</td><td class="p-2 border border-emerald-200 font-semibold">Octahedral</td></tr>
+                        <tr class="bg-emerald-50/40"><td class="p-2 border border-emerald-200 font-bold font-mono-custom">NH₄⁺ / SO₄²⁻</td><td class="p-2 border border-emerald-200 text-center">4</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">109.5°</td><td class="p-2 border border-emerald-200 font-semibold">Tetrahedral</td></tr>
+                        <tr><td class="p-2 border border-emerald-200 font-bold font-mono-custom">CO₃²⁻ / NO₃⁻</td><td class="p-2 border border-emerald-200 text-center">3</td><td class="p-2 border border-emerald-200 text-center">0</td><td class="p-2 border border-emerald-200 text-center font-mono-custom">120°</td><td class="p-2 border border-emerald-200 font-semibold">Trigonal planar</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="p-4 bg-emerald-50/90 border border-emerald-200 rounded-xl text-xs text-slate-700 leading-relaxed">
+                <strong class="text-emerald-950">Isoelectronic Species:</strong> Molecules and ions with exactly the same number and arrangement of electrons are called <strong>isoelectronic</strong> (for example, \(\text{CH}_4\) and \(\text{NH}_4^+\)). Isoelectronic species always have the <strong>exact same shape</strong>.
+            </div>
+        </section>
+
+        <!-- Section 4: Progress Checks -->
+        <section class="space-y-6">
+            <div class="border-b border-emerald-300 pb-2">
+                <h2 class="text-xl md:text-2xl font-bold text-emerald-950 flex items-center gap-2.5">
+                    <span class="flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-600 text-white text-xs font-bold font-mono-custom">04</span>
+                    Progress Checks
+                </h2>
+            </div>
+
+            <!-- Task 1: Molecules -->
+            <div class="glass-card p-6 rounded-2xl space-y-4 text-xs">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-100 pb-2">
+                    <h3 class="font-bold text-sm text-slate-900">Task 1: Predict the Shape &amp; Bond Angle of Molecules</h3>
+                    <button type="button" onclick="gradeMolecules()" class="bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-1.5 px-4 rounded-lg transition">Check Answers</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 font-mono-custom" id="pc-mol-grid"></div>
+                <div id="pc-mol-summary" class="font-sans font-semibold text-xs"></div>
+            </div>
+
+            <!-- Task 2: Ions -->
+            <div class="glass-card p-6 rounded-2xl space-y-4 text-xs">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-100 pb-2">
+                    <h3 class="font-bold text-sm text-slate-900">Task 2: Predict the Shape &amp; Bond Angle of Ions</h3>
+                    <button type="button" onclick="gradeIons()" class="bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-1.5 px-4 rounded-lg transition">Check Answers</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 font-mono-custom" id="pc-ion-grid"></div>
+                <div id="pc-ion-summary" class="font-sans font-semibold text-xs"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-300 py-10 px-6 text-center text-xs border-t border-emerald-900">
+        <p>&copy; 2026 A-Level Chemistry Learning Module &bull; &copy; stematrix.co.uk</p>
+    </footer>
+
+    <script>
+        // ==========================================
+        // 1. INTERACTIVE VSEPR SHAPE EXPLORER
+        // ==========================================
+        const vseprData = {
+            "CH4": {
+                shape: "Tetrahedral",
+                angle: "109.5°",
+                bp: 4,
+                lp: 0,
+                desc: "Four bonding pairs arrange themselves symmetrically to minimise repulsion, giving a tetrahedral geometry with bond angles of 109.5°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <line x1="120" y1="90" x2="120" y2="35" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="90" x2="65" y2="125" stroke="#cbd5e1" stroke-width="3"/>
+                    <polygon points="120,90 128,150 112,150" fill="#38bdf8"/>
+                    <line x1="120" y1="90" x2="178" y2="116" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="90" r="16" fill="#334155" stroke="#cbd5e1" stroke-width="2"/><text x="120" y="95" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+                    <circle cx="120" cy="30" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="120" y="34" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="60" cy="128" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="60" y="132" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="120" cy="156" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="120" y="160" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="184" cy="118" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="184" y="122" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <text x="155" y="64" fill="#fde047" font-size="11" font-family="'JetBrains Mono', monospace" font-weight="bold">109.5°</text>
+                </svg>`
+            },
+            "NH3": {
+                shape: "Trigonal pyramidal",
+                angle: "107°",
+                bp: 3,
+                lp: 1,
+                desc: "Three bonding pairs and one lone pair. The lone pair repels more strongly than bonding pairs, reducing the bond angle from 109.5° by about 2.5° to 107°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <path d="M 120 75 C 95 25, 145 25, 120 75 Z" fill="#facc15" fill-opacity="0.3" stroke="#fde047" stroke-width="1.5"/>
+                    <circle cx="114" cy="46" r="3" fill="#fde047"/><circle cx="126" cy="46" r="3" fill="#fde047"/>
+                    <line x1="120" y1="88" x2="65" y2="128" stroke="#cbd5e1" stroke-width="3"/>
+                    <polygon points="120,88 128,150 112,150" fill="#38bdf8"/>
+                    <line x1="120" y1="88" x2="178" y2="120" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="88" r="16" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/><text x="120" y="93" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">N</text>
+                    <circle cx="60" cy="132" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="60" y="136" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="120" cy="156" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="120" y="160" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="184" cy="122" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="184" y="126" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <text x="155" y="148" fill="#fde047" font-size="11" font-family="'JetBrains Mono', monospace" font-weight="bold">107°</text>
+                </svg>`
+            },
+            "H2O": {
+                shape: "Non-linear (bent)",
+                angle: "104.5°",
+                bp: 2,
+                lp: 2,
+                desc: "Two bonding pairs and two lone pairs. LP–LP repulsion is strongest, compressing the H–O–H bond angle by ~5° from 109.5° to 104.5°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <path d="M 110 80 C 78 30, 52 46, 110 80 Z" fill="#facc15" fill-opacity="0.3" stroke="#fde047" stroke-width="1.5"/>
+                    <path d="M 130 80 C 162 30, 188 46, 130 80 Z" fill="#facc15" fill-opacity="0.3" stroke="#fde047" stroke-width="1.5"/>
+                    <circle cx="80" cy="50" r="2.8" fill="#fde047"/><circle cx="90" cy="44" r="2.8" fill="#fde047"/>
+                    <circle cx="150" cy="44" r="2.8" fill="#fde047"/><circle cx="160" cy="50" r="2.8" fill="#fde047"/>
+                    <polygon points="120,90 70,145 60,136" fill="#38bdf8"/>
+                    <line x1="120" y1="90" x2="174" y2="140" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="90" r="16" fill="#e11d48" stroke="#fda4af" stroke-width="2"/><text x="120" y="95" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="62" cy="144" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="62" y="148" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="178" cy="144" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="178" y="148" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">H</text>
+                    <text x="120" y="150" fill="#fde047" font-size="11" font-family="'JetBrains Mono', monospace" font-weight="bold" text-anchor="middle">104.5°</text>
+                </svg>`
+            },
+            "CO2": {
+                shape: "Linear",
+                angle: "180°",
+                bp: 2,
+                lp: 0,
+                desc: "Each C=O double bond is treated as one bonding region. Two bonding regions repel equally to opposite sides, giving a linear shape at 180°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <line x1="65" y1="88" x2="175" y2="88" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <line x1="65" y1="98" x2="175" y2="98" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <circle cx="55" cy="93" r="16" fill="#e11d48" stroke="#fda4af" stroke-width="2"/><text x="55" y="98" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="120" cy="93" r="16" fill="#334155" stroke="#cbd5e1" stroke-width="2"/><text x="120" y="98" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+                    <circle cx="185" cy="93" r="16" fill="#e11d48" stroke="#fda4af" stroke-width="2"/><text x="185" y="98" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">O</text>
+                    <text x="120" y="55" fill="#fde047" font-size="12" font-family="'JetBrains Mono', monospace" font-weight="bold" text-anchor="middle">180°</text>
+                </svg>`
+            },
+            "BF3": {
+                shape: "Trigonal planar",
+                angle: "120°",
+                bp: 3,
+                lp: 0,
+                desc: "Three bonding pairs and zero lone pairs around boron arrange flat in a plane at 120° intervals.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <line x1="120" y1="95" x2="120" y2="35" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="95" x2="64" y2="132" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="95" x2="176" y2="132" stroke="#cbd5e1" stroke-width="3"/>
+                    <circle cx="120" cy="95" r="16" fill="#be185d" stroke="#f9a8d4" stroke-width="2"/><text x="120" y="100" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">B</text>
+                    <circle cx="120" cy="30" r="13" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="120" y="34" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="60" cy="135" r="13" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="60" y="139" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="180" cy="135" r="13" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="180" y="139" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">F</text>
+                    <text x="120" y="158" fill="#fde047" font-size="11" font-family="'JetBrains Mono', monospace" font-weight="bold" text-anchor="middle">120°</text>
+                </svg>`
+            },
+            "PCl5": {
+                shape: "Trigonal bipyramidal",
+                angle: "90°, 120°, 180°",
+                bp: 5,
+                lp: 0,
+                desc: "Five bonding pairs around phosphorus: three equatorial bonds at 120° and two axial bonds at 90° to the equatorial plane (180° to each other).",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <line x1="120" y1="92" x2="120" y2="28" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="92" x2="120" y2="156" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="92" x2="60" y2="92" stroke="#cbd5e1" stroke-width="3"/>
+                    <polygon points="120,92 178,76 174,88" fill="#38bdf8"/>
+                    <line x1="120" y1="92" x2="178" y2="112" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="92" r="16" fill="#7e22ce" stroke="#d8b4fe" stroke-width="2"/><text x="120" y="97" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">P</text>
+                    <circle cx="120" cy="24" r="12" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="120" y="28" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Cl</text>
+                    <circle cx="120" cy="160" r="12" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="120" y="164" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Cl</text>
+                    <circle cx="54" cy="92" r="12" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="54" y="96" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Cl</text>
+                    <circle cx="184" cy="78" r="12" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="184" y="82" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Cl</text>
+                    <circle cx="184" cy="116" r="12" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="184" y="120" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Cl</text>
+                </svg>`
+            },
+            "SF6": {
+                shape: "Octahedral",
+                angle: "90° and 180°",
+                bp: 6,
+                lp: 0,
+                desc: "Six bonding pairs around sulfur spread symmetrically along the x, y, and z axes with bond angles of 90° and 180°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <line x1="120" y1="92" x2="120" y2="28" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="92" x2="120" y2="156" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="92" x2="62" y2="74" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <line x1="120" y1="92" x2="178" y2="74" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <polygon points="120,92 60,112 64,122" fill="#38bdf8"/>
+                    <polygon points="120,92 180,112 176,122" fill="#38bdf8"/>
+                    <circle cx="120" cy="92" r="16" fill="#ca8a04" stroke="#fef08a" stroke-width="2"/><text x="120" y="97" fill="#fff" font-size="13" font-weight="bold" text-anchor="middle">S</text>
+                    <circle cx="120" cy="24" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="120" y="28" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="120" cy="160" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="120" y="164" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="56" cy="72" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="56" y="76" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="184" cy="72" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="184" y="76" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="56" cy="118" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="56" y="122" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                    <circle cx="184" cy="118" r="11" fill="#15803d" stroke="#86efac" stroke-width="1.5"/><text x="184" y="122" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">F</text>
+                </svg>`
+            },
+            "NH4+": {
+                shape: "Tetrahedral",
+                angle: "109.5°",
+                bp: 4,
+                lp: 0,
+                desc: "Isoelectronic with CH₄. Four bonding pairs (including one dative N→H bond) and zero lone pairs give a symmetrical tetrahedral ion at 109.5°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <text x="34" y="112" fill="#e2e8f0" font-size="78" font-weight="200">[</text>
+                    <text x="192" y="112" fill="#e2e8f0" font-size="78" font-weight="200">]</text>
+                    <text x="212" y="54" fill="#38bdf8" font-size="16" font-weight="bold">+</text>
+                    <line x1="120" y1="90" x2="120" y2="38" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="90" x2="72" y2="125" stroke="#cbd5e1" stroke-width="3"/>
+                    <polygon points="120,90 127,145 113,145" fill="#38bdf8"/>
+                    <line x1="120" y1="90" x2="170" y2="116" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="90" r="15" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/><text x="120" y="95" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">N</text>
+                    <circle cx="120" cy="34" r="11" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="120" y="38" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="68" cy="128" r="11" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="68" y="132" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="120" cy="150" r="11" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="120" y="154" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">H</text>
+                    <circle cx="174" cy="118" r="11" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.5"/><text x="174" y="122" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">H</text>
+                </svg>`
+            },
+            "CO32-": {
+                shape: "Trigonal planar",
+                angle: "120°",
+                bp: 3,
+                lp: 0,
+                desc: "Three bonding regions around carbon (one double bond and two single bonds) with no lone pairs give a trigonal planar ion at 120°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <text x="30" y="112" fill="#e2e8f0" font-size="78" font-weight="200">[</text>
+                    <text x="192" y="112" fill="#e2e8f0" font-size="78" font-weight="200">]</text>
+                    <text x="208" y="54" fill="#f43f5e" font-size="13" font-weight="bold">2-</text>
+                    <line x1="116" y1="95" x2="116" y2="38" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <line x1="124" y1="95" x2="124" y2="38" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <line x1="120" y1="95" x2="72" y2="130" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="95" x2="168" y2="130" stroke="#cbd5e1" stroke-width="3"/>
+                    <circle cx="120" cy="95" r="15" fill="#334155" stroke="#cbd5e1" stroke-width="2"/><text x="120" y="100" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">C</text>
+                    <circle cx="120" cy="34" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="120" y="38" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="68" cy="134" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="68" y="138" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="172" cy="134" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="172" y="138" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                </svg>`
+            },
+            "NO3-": {
+                shape: "Trigonal planar",
+                angle: "120°",
+                bp: 3,
+                lp: 0,
+                desc: "Isoelectronic with CO₃²⁻. Three bonding regions around nitrogen and zero lone pairs give a trigonal planar ion at 120°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <text x="30" y="112" fill="#e2e8f0" font-size="78" font-weight="200">[</text>
+                    <text x="192" y="112" fill="#e2e8f0" font-size="78" font-weight="200">]</text>
+                    <text x="210" y="54" fill="#f43f5e" font-size="15" font-weight="bold">-</text>
+                    <line x1="116" y1="95" x2="116" y2="38" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <line x1="124" y1="95" x2="124" y2="38" stroke="#cbd5e1" stroke-width="2.5"/>
+                    <line x1="120" y1="95" x2="72" y2="130" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="95" x2="168" y2="130" stroke="#cbd5e1" stroke-width="3"/>
+                    <circle cx="120" cy="95" r="15" fill="#2563eb" stroke="#93c5fd" stroke-width="2"/><text x="120" y="100" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">N</text>
+                    <circle cx="120" cy="34" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="120" y="38" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="68" cy="134" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="68" y="138" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="172" cy="134" r="12" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="172" y="138" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                </svg>`
+            },
+            "SO42-": {
+                shape: "Tetrahedral",
+                angle: "109.5°",
+                bp: 4,
+                lp: 0,
+                desc: "Four bonding regions around sulfur and zero lone pairs yield a symmetrical tetrahedral ion with bond angles of 109.5°.",
+                svg: `<svg width="240" height="185" viewBox="0 0 240 185">
+                    <text x="30" y="112" fill="#e2e8f0" font-size="78" font-weight="200">[</text>
+                    <text x="192" y="112" fill="#e2e8f0" font-size="78" font-weight="200">]</text>
+                    <text x="208" y="54" fill="#f43f5e" font-size="13" font-weight="bold">2-</text>
+                    <line x1="120" y1="90" x2="120" y2="38" stroke="#cbd5e1" stroke-width="3"/>
+                    <line x1="120" y1="90" x2="72" y2="125" stroke="#cbd5e1" stroke-width="3"/>
+                    <polygon points="120,90 127,145 113,145" fill="#38bdf8"/>
+                    <line x1="120" y1="90" x2="170" y2="116" stroke="#94a3b8" stroke-width="4" stroke-dasharray="4"/>
+                    <circle cx="120" cy="90" r="15" fill="#ca8a04" stroke="#fef08a" stroke-width="2"/><text x="120" y="95" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">S</text>
+                    <circle cx="120" cy="34" r="11" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="120" y="38" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="68" cy="128" r="11" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="68" y="132" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="120" cy="150" r="11" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="120" y="154" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                    <circle cx="174" cy="118" r="11" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/><text x="174" y="122" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">O</text>
+                </svg>`
+            }
+        };
+
+        function selectVsepr(key) {
+            const d = vseprData[key];
+            if (!d) return;
+            document.getElementById('vsepr-svg-stage').innerHTML = d.svg;
+            document.getElementById('vsepr-shape-badge').textContent = d.shape;
+            document.getElementById('vsepr-angle-badge').textContent = d.angle;
+            document.getElementById('vsepr-bp').textContent = d.bp;
+            document.getElementById('vsepr-lp').textContent = d.lp;
+            document.getElementById('vsepr-desc').textContent = d.desc;
+
+            Object.keys(vseprData).forEach(k => {
+                const btn = document.getElementById(`vtab-${k}`);
+                if (!btn) return;
+                btn.className = k === key
+                    ? "nav-tab active px-3 py-1.5 rounded-lg border border-emerald-300 transition"
+                    : "nav-tab px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-slate-700 hover:bg-emerald-50 transition";
+            });
+        }
+
+        // ==========================================
+        // 2. PROGRESS CHECKS (AUTO-MARKED)
+        // ==========================================
+        const shapeOptions = [
+            "Linear",
+            "Non-linear (bent)",
+            "Trigonal planar",
+            "Trigonal pyramidal",
+            "Tetrahedral",
+            "Square planar",
+            "Trigonal bipyramidal",
+            "Octahedral"
+        ];
+
+        const molTasks = [
+            { id: "m1", label: "i. BeCl₂", shape: "Linear", angle: "180°" },
+            { id: "m2", label: "ii. PCl₃", shape: "Trigonal pyramidal", angle: "107°" },
+            { id: "m3", label: "iii. H₂S", shape: "Non-linear (bent)", angle: "104.5°" },
+            { id: "m4", label: "iv. SnCl₂", shape: "Non-linear (bent)", angle: "118° (or ~95–118°)" },
+            { id: "m5", label: "v. SO₂", shape: "Non-linear (bent)", angle: "118°" },
+            { id: "m6", label: "vi. SO₃", shape: "Trigonal planar", angle: "120°" },
+            { id: "m7", label: "vii. SF₆", shape: "Octahedral", angle: "90° and 180°" },
+            { id: "m8", label: "viii. XeF₄", shape: "Square planar", angle: "90° and 180°" }
+        ];
+
+        const ionTasks = [
+            { id: "i1", label: "i. PCl₄⁺", shape: "Tetrahedral", angle: "109.5°" },
+            { id: "i2", label: "ii. PCl₆⁻", shape: "Octahedral", angle: "90° and 180°" },
+            { id: "i3", label: "iii. SO₄²⁻", shape: "Tetrahedral", angle: "109.5°" },
+            { id: "i4", label: "iv. NO₂⁻", shape: "Non-linear (bent)", angle: "118°" },
+            { id: "i5", label: "v. SO₃²⁻", shape: "Trigonal pyramidal", angle: "107°" },
+            { id: "i6", label: "vi. CH₃⁺", shape: "Trigonal planar", angle: "120°" },
+            { id: "i7", label: "vii. CH₃⁻", shape: "Trigonal pyramidal", angle: "107°" }
+        ];
+
+        function buildTaskGrid(containerId, list) {
+            const opts = shapeOptions.map(s => `<option value="${s}">${s}</option>`).join('');
+            document.getElementById(containerId).innerHTML = list.map(item => `
+                <div class="bg-emerald-50/70 p-3 rounded-xl border border-emerald-200 space-y-1.5">
+                    <label class="block font-bold text-emerald-950">${item.label}</label>
+                    <select id="sel-${item.id}" class="w-full p-1.5 rounded border border-emerald-300 bg-white text-slate-800 text-[11px] font-sans">
+                        <option value="">-- Select shape --</option>
+                        ${opts}
+                    </select>
+                    <div id="fb-${item.id}" class="text-[10px] font-sans font-semibold min-h-[16px]"></div>
+                </div>
+            `).join('');
+        }
+
+        function gradeList(list, summaryId) {
+            let score = 0;
+            list.forEach(item => {
+                const val = document.getElementById(`sel-${item.id}`).value;
+                const fb = document.getElementById(`fb-${item.id}`);
+                if (val === item.shape) {
+                    score++;
+                    fb.textContent = `✓ ${item.shape} (${item.angle})`;
+                    fb.className = "text-[10px] font-sans font-semibold text-emerald-700 min-h-[16px]";
+                } else {
+                    fb.textContent = `✗ Expected: ${item.shape} (${item.angle})`;
+                    fb.className = "text-[10px] font-sans font-semibold text-rose-600 min-h-[16px]";
+                }
+            });
+            const sum = document.getElementById(summaryId);
+            sum.textContent = `Score: ${score} / ${list.length}`;
+            sum.className = score === list.length ? "font-sans font-bold text-xs text-emerald-700" : "font-sans font-semibold text-xs text-slate-700";
+        }
+
+        function gradeMolecules() { gradeList(molTasks, 'pc-mol-summary'); }
+        function gradeIons() { gradeList(ionTasks, 'pc-ion-summary'); }
+
+        // Initialization
+        window.addEventListener('DOMContentLoaded', () => {
+            selectVsepr('CH4');
+            buildTaskGrid('pc-mol-grid', molTasks);
+            buildTaskGrid('pc-ion-grid', ionTasks);
+        });
+    </script>
+</body>
+</html>
